@@ -1,0 +1,11 @@
+sim/build/
+*.vvp
+*.vcd
+*.log
+*.jou
+*.str
+.Xil/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
