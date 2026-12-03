@@ -159,12 +159,3 @@ The testbenches send real 115200 baud UART frames. They shorten only the long ti
 | Load | `s` | Short circuit (3.5 A) |
 | Load | `n` | Back to normal readings |
 
-## Team
-
-Capstone project, School of Electronics Engineering (SENSE), VIT-AP University.
-
-- A.K. Sankeerthana
-- Athika J
-- Moningi Vainavi
-
-**Guide:** Dr. Pillutla Siva Ramakrishna
